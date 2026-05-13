@@ -2,17 +2,26 @@
 
 ```javascript
 const theo = {
-  school: "RWTH Aachen",
-  languages: ["Javascipt", "Typescript", "SQL", "Java", "C", "Python", "HTML", "CSS"],
-  tools: ["React", "Node", "PrismaORM"],
+  school: 'RWTH Aachen',
+  languages: [
+    'Javascipt',
+    'Typescript',
+    'SQL',
+    'Java',
+    'C',
+    'Python',
+    'HTML',
+    'CSS',
+  ],
+  tools: ['React', 'Node', 'PrismaORM'],
 
-  organizations: ["Aachen Data Science Club"],
+  organizations: ['Aachen Data Science Club'],
 
   interests: {
-    music: ["Piano", "Guitar"],
-    sports: "Swimming",
-  }
-}
+    music: ['Piano', 'Guitar'],
+    sports: 'Swimming',
+  },
+};
 ```
 
 <!--
