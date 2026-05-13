@@ -3,16 +3,7 @@
 ```javascript
 const theo = {
   school: 'RWTH Aachen',
-  languages: [
-    'Javascipt',
-    'Typescript',
-    'SQL',
-    'Java',
-    'C',
-    'Python',
-    'HTML',
-    'CSS',
-  ],
+  languages: [ 'Javascipt', 'Typescript', 'SQL', 'Java', 'C', 'Python', 'HTML', 'CSS'],
   tools: ['React', 'Node', 'PrismaORM'],
 
   organizations: ['Aachen Data Science Club'],
